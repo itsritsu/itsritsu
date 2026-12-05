@@ -4,7 +4,9 @@
   <img src="https://cdn.corenexis.com/f/gr2vjFdZdxZ.png" width="900" alt="header decoration" />
 </p>
 
-#### ˚₊‎ ‧‎ ꒰‎ ‎ ‎ 𝚃𝚑𝚎 𝙿𝚘𝚗𝚢 𝚃𝚘𝚠𝚗'𝚜 𝙴𝚗𝚔𝚒𝚍𝚞‎ ‎ ‎ ꒱‎ ‧‎ ₊˚
+<p align="center">
+  <img src="https://cdn.corenexis.com/f/Y4VMwZsJ.png" width="250" alt="header decoration" />
+</p>
 
 <br>
 
