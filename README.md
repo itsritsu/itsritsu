@@ -15,7 +15,7 @@
 <br>
   
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/AEeIDtAV.png" width="600" alt="header decoration"
+  <img src="https://cdn.corenexis.com/f/AEeIDtAV.png" width="550" alt="header decoration"
 
 <br>
 
