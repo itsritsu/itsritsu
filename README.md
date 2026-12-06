@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/Y4VMwZsJ.png" width="250" alt="header decoration" />
+  <img src="https://cdn.corenexis.com/f/uMzm5UuK.png" width="250" alt="header decoration" />
 </p>
 
 <br>
@@ -14,7 +14,8 @@
 
 <br>
   
-<img width="900" height="300" alt="ไม่มีชื่อ 77_20261018003011" src="https://github.com/user-attachments/assets/b73a2651-75f4-44bd-9798-87cb88a71370" />
+<p align="center">
+  <img src="https://cdn.corenexis.com/f/AEeIDtAV.png" width="600" alt="header decoration"
 
 <br>
 
