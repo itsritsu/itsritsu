@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/d2QsVWGp.png" width="700" alt="header decoration" />
+  <img src="https://cdn.corenexis.com/f/eelt2ut7.png" width="700" alt="header decoration" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <br>
   
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/IWVbDGJK.png" width="450" alt="header decoration"
+  <img src="https://cdn.corenexis.com/f/6f91NMcU.png" width="450" alt="header decoration"
 
 <br>
 
@@ -28,7 +28,7 @@
 </div>
 
 <p align="center">
-  <img src="https://cdn.corenexis.com/f/PIjdetBW.png" width="700" alt="header decoration" />
+  <img src="https://cdn.corenexis.com/f/ewEJ0ARH.png" width="700" alt="header decoration" />
 </p>
 
 ---
